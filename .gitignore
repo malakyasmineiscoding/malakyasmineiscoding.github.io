@@ -1,0 +1,7 @@
+desktop.ini
+*.bak
+*.refactor_bak
+*.win7.bak
+node_modules/
+.DS_Store
+Thumbs.db
